@@ -56,7 +56,8 @@ It supports deposits, withdrawals, fund transfers, transaction history and accou
 9. Execute testing commands.
 
 ## Author
-CSE Student
+Likitha priya A M,
+BE Computer Science and Engineering
 
 ## Project Type
 SQL Database Management Project
